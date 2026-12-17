@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Passport Photo Generator";
+}
+
+<div class="container mt-5">
+    <h2>Passport Photo Generator</h2>
+
+    <form asp-controller="Image"
+          asp-action="Generate"
+          method="post"
+          enctype="multipart/form-data">
+
+        <div class="mb-3">
+            <label class="form-label">
+                Select your photograph
+            </label>
+
+            <input type="file"
+                   name="file"
+                   class="form-control"
+                   accept=".jpg,.jpeg,.png"
+                   required />
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Generate Passport Photo
+        </button>
+    </form>
+</div>

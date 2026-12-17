@@ -1,0 +1,42 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test results and coverage
+TestResults/
+*.trx
+coverage/
+
+# Generated files
+GeneratedFiles/
+artifacts/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local development configuration and secrets
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+
+# User-specific ASP.NET Core development certificate
+*.pfx
+
+# Publish output
+publish/
+PublishProfiles/
+
+# NuGet packages
+*.nupkg
+*.snupkg

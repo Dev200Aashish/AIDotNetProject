@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Background Removal";
+}
+
+<h2>Remove Image Background</h2>
+
+<form asp-controller="Home"
+      asp-action="Remove"
+      method="post"
+      enctype="multipart/form-data">
+
+    <input type="file"
+           name="file"
+           accept="image/*"
+           required />
+
+    <button type="submit">Remove Background</button>
+</form>
